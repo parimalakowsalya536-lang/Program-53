@@ -1,0 +1,8 @@
+import bisect
+
+def countFreq(arr, target):
+    # bisect_left finds the first possible position
+    # bisect_right finds the last possible position
+    left = bisect.bisect_left(arr, target)
+    right = bisect.bisect_right(arr, target)
+    return right - left
